@@ -12,4 +12,4 @@ Read-only? Add `"--read-only"` to `args`.
 Alternative without a local process: a remote definition stored on ampcode.com works in orbs:
 `amp mcp remote --personal add Synter https://mcp.synterai.com --auth oauth`
 
-This starter runs the open-source npm package `@synterai/mcp-server` (16 ad platforms). The hosted server covers 43. Reads are free; $0.25 per verified write, 0% of ad spend.
+This starter runs the open-source npm package `@synterai/mcp-server` (16 ad platforms). The hosted server covers 30+ ad platforms (16 with full end-to-end campaign creation). Own-account reads are $0.00 forever, and all active paid plans (from $20/mo Solo) include unlimited routine ad writes ($0.00/write) with 0% of ad spend.
